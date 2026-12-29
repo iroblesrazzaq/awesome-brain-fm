@@ -2,7 +2,7 @@
 
 Foundation models pretrained on recordings of brain activity: EEG, MEG, iEEG/ECoG, spiking and calcium imaging, fMRI, and fNIRS. Generated from the [Brain FM Digest](https://iroblesrazzaq.github.io/brain-fm-digest/), which tracks every brain-FM paper on arXiv (benchmarks, surveys and post-training work too). This list keeps only papers that introduce a new model.
 
-**272 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
+**273 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
 
 ## Contents
 
@@ -12,7 +12,7 @@ Foundation models pretrained on recordings of brain activity: EEG, MEG, iEEG/ECo
 - [Spiking & Calcium Imaging](#spiking--calcium-imaging) (30)
 - [fMRI](#fmri) (56)
 - [fNIRS](#fnirs) (2)
-- [Multimodal (2+ brain modalities)](#multimodal-2-brain-modalities) (21)
+- [Multimodal (2+ brain modalities)](#multimodal-2-brain-modalities) (22)
 
 ## EEG
 
@@ -1127,6 +1127,10 @@ Models pretrained across two or more brain-recording modalities. [Browse all Mul
 - **iEEG Can Help EEG: Improving Clinical Scalp EEG Analysis through Intracranial Priors `EEG` `iEEG`**  
   [paper](https://arxiv.org/abs/2611.20435) · *Xianglong Bao et al.* · arXiv 2026 · [code](https://github.com/Xianglong-Bao/ReBrain)  
   A framework that uses a frozen iEEG-trained signal-to-signal prior to reprogram and denoise scalp EEG for improved downstream analysis.
+
+- **BrainCoT: A Multi-Task Zero-Shot Brain Signal Foundation Model with Neurometric-Anchored Chain-of-Thought Reasoning `EEG` `iEEG`**  
+  [paper](https://arxiv.org/abs/2611.09082) · *Yiyu Gui et al.* · arXiv 2026 · [code](https://github.com/5GYYYYY/BrainCoT)  
+  A multi-task zero-shot brain signal foundation model that employs neurometric-anchored Chain-of-Thought reasoning for verifiable predictions.
 
 - **iBrain: A Unified Foundation Model Reading the Brain from Surface to Spikes `iEEG` `Spikes`**  
   [paper](https://arxiv.org/abs/2609.06960) · *Ying Chen et al.* · arXiv 2026  
