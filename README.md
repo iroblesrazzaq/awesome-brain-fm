@@ -2,11 +2,11 @@
 
 Foundation models pretrained on recordings of brain activity: EEG, MEG, iEEG/ECoG, spiking and calcium imaging, fMRI, and fNIRS. Generated from the [Brain FM Digest](https://iroblesrazzaq.github.io/brain-fm-digest/), which tracks every brain-FM paper on arXiv (benchmarks, surveys and post-training work too). This list keeps only papers that introduce a new model.
 
-**273 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
+**276 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
 
 ## Contents
 
-- [EEG](#eeg) (144)
+- [EEG](#eeg) (147)
 - [MEG](#meg) (6)
 - [iEEG / ECoG / sEEG](#ieeg--ecog--seeg) (13)
 - [Spiking & Calcium Imaging](#spiking--calcium-imaging) (30)
@@ -19,6 +19,14 @@ Foundation models pretrained on recordings of brain activity: EEG, MEG, iEEG/ECo
 The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https://github.com/iroblesrazzaq/awesome-eeg-fm). [Browse all EEG papers in the digest](https://iroblesrazzaq.github.io/brain-fm-digest/eeg/).
 
 ### 2026
+
+- **Beyond Scaling: How Architecture, Training Dynamics, and Readout Shape EEG Foundation Models**  
+  [paper](https://arxiv.org/abs/2612.42653) · *Jeet Bandhu Lahiri et al.* · arXiv 2026  
+  A systematic study of EEG foundation model design choices that results in Chiku, a family of compact encoders outperforming larger models on clinical tasks.
+
+- **BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering**  
+  [paper](https://arxiv.org/abs/2612.37439) · *Antoine Honoré et al.* · arXiv 2026  
+  A family of EEG foundation models that enhances masked log-spectrum reconstruction with an entropy-based deep clustering regularizer to optimize the embedding space structure.
 
 - **Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining**  
   [paper](https://arxiv.org/abs/2612.31108) · *Honglin Li et al.* · arXiv 2026  
@@ -433,6 +441,10 @@ The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https:/
 - **DIVER-0 : A Fully Channel Equivariant EEG Foundation Model**  
   [paper](https://arxiv.org/abs/2507.14141) · *Danny Dongyeop Han et al.* · arXiv 2025 · [code](https://github.com/cha-lab/DIVER-0)  
   DIVER-0 is a novel EEG foundation model that achieves competitive performance with only 10% of pretraining data while maintaining strict channel permutation equivariance for robust cross-dataset generalization.
+
+- **PhysioWave: A Multi-Scale Wavelet-Transformer for Physiological Signal Representation**  
+  [paper](https://arxiv.org/abs/2506.10351) · *Yanlong Chen et al.* · arXiv 2025 · [code](https://github.com/ForeverBlue816/PhysioWave)  
+  A multi-scale wavelet-transformer framework for physiological signals that introduces large-scale pretrained models for EMG and ECG and a unified multi-modal fusion system.
 
 - **CodeBrain: Bridging Decoupled Tokenizer and Multi-Scale Architecture for EEG Foundation Model**  
   [paper](https://arxiv.org/abs/2506.09110) · *Jingying Ma et al.* · arXiv 2025  
