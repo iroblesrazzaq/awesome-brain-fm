@@ -2,23 +2,27 @@
 
 Foundation models pretrained on recordings of brain activity: EEG, MEG, iEEG/ECoG, spiking and calcium imaging, fMRI, and fNIRS. Generated from the [Brain FM Digest](https://iroblesrazzaq.github.io/brain-fm-digest/), which tracks every brain-FM paper on arXiv (benchmarks, surveys and post-training work too). This list keeps only papers that introduce a new model.
 
-**276 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
+**283 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
 
 ## Contents
 
-- [EEG](#eeg) (147)
+- [EEG](#eeg) (148)
 - [MEG](#meg) (6)
 - [iEEG / ECoG / sEEG](#ieeg--ecog--seeg) (13)
-- [Spiking & Calcium Imaging](#spiking--calcium-imaging) (30)
-- [fMRI](#fmri) (56)
+- [Spiking & Calcium Imaging](#spiking--calcium-imaging) (32)
+- [fMRI](#fmri) (59)
 - [fNIRS](#fnirs) (2)
-- [Multimodal (2+ brain modalities)](#multimodal-2-brain-modalities) (22)
+- [Multimodal (2+ brain modalities)](#multimodal-2-brain-modalities) (23)
 
 ## EEG
 
 The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https://github.com/iroblesrazzaq/awesome-eeg-fm). [Browse all EEG papers in the digest](https://iroblesrazzaq.github.io/brain-fm-digest/eeg/).
 
 ### 2026
+
+- **vNeuro: Foundation for EEG Vision Models**  
+  [paper](https://arxiv.org/abs/2612.46051) · *Zihang Wang et al.* · arXiv 2026  
+  A framework that repurposes a frozen, video-pretrained V-JEPA encoder for EEG analysis via a trainable time-frequency adapter.
 
 - **Beyond Scaling: How Architecture, Training Dynamics, and Readout Shape EEG Foundation Models**  
   [paper](https://arxiv.org/abs/2612.42653) · *Jeet Bandhu Lahiri et al.* · arXiv 2026  
@@ -728,6 +732,10 @@ The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https:/
 
 ### 2026
 
+- **Adapting Pretrained ASR Models for Brain-to-Text Decoding**  
+  [paper](https://arxiv.org/abs/2612.37829) · *Joseph T. Costello et al.* · arXiv 2026  
+  Adapts the audio-pretrained Whisper ASR model for end-to-end brain-to-text decoding using intracortical recordings.
+
 - **CorticAll: A Universal Intracortical Decoder For Communication BCIs**  
   [paper](https://arxiv.org/abs/2612.30820) · *Michal Olak et al.* · arXiv 2026  
   A universal intracortical decoder that handles heterogeneous channel sets across multiple communication modalities using a shared spatial encoder and temporal transformer.
@@ -821,6 +829,10 @@ The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https:/
 - **Generalizable, real-time neural decoding with hybrid state-space models**  
   [paper](https://arxiv.org/abs/2506.05320) · *Avery Hee-Woon Ryoo et al.* · arXiv 2025 · [code](https://possm-brain.github.io)  
   A hybrid neural decoder combining cross-attention spike tokenization with a state-space model backbone for efficient, real-time, and generalizable decoding.
+
+- **Neural Encoding and Decoding at Scale**  
+  [paper](https://arxiv.org/abs/2504.08201) · *Yizi Zhang et al.* · arXiv 2025 · [code](https://ibl-neds.github.io/)  
+  A multimodal transformer model that simultaneously performs neural encoding and decoding using a multi-task masking strategy.
 
 - **SimSort: A Data-Driven Framework for Spike Sorting by Large-Scale Electrophysiology Simulation**  
   [paper](https://arxiv.org/abs/2502.03198) · *Yimu Zhang et al.* · arXiv 2025 · [code](https://SimSortTool.github.io)  
@@ -969,6 +981,18 @@ The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https:/
 - **SLIM-Brain: Adaptive Sparse Routing for Voxel-Level fMRI Foundation Models**  
   [paper](https://arxiv.org/abs/2512.21881) · *Mo Wang et al.* · arXiv 2025  
   An atlas-free fMRI foundation model using adaptive sparse routing to selectively process representative temporal windows and foreground voxels.
+
+- **Brain-Semantoks: Learning Semantic Tokens of Brain Dynamics with a Self-Distilled Foundation Model**  
+  [paper](https://arxiv.org/abs/2512.11582) · *Sam Gijsen et al.* · arXiv 2025 · [code](https://github.com/SamGijsen/Brain-Semantoks)  
+  A self-supervised fMRI foundation model that uses a semantic tokenizer and self-distillation to learn abstract, stable representations of brain dynamics.
+
+- **fMRI-LM: Towards a Universal Foundation Model for Language-Aligned fMRI Understanding**  
+  [paper](https://arxiv.org/abs/2511.21760) · *Yuxiang Wei et al.* · arXiv 2025 · [code](https://github.com/yuxiangwei0808/fMRI-LM)  
+  A three-stage foundation model that aligns fMRI brain activity with language using a neural tokenizer and a synthetic descriptive corpus for LLM adaptation.
+
+- **BrainCSD: A Hierarchical Consistency-Driven MoE Foundation Model for Unified Connectome Synthesis and Multitask Brain Trait Prediction**  
+  [paper](https://arxiv.org/abs/2511.05630) · *Xiongri Shen et al.* · arXiv 2025 · [code](https://github.com/SXR3015/BrainCSD)  
+  A hierarchical Mixture-of-Experts (MoE) foundation model that synthesizes functional and structural connectomes from raw fMRI/dMRI to enable robust brain trait prediction under missing-modality settings.
 
 - **Large Connectome Model: An fMRI Foundation Model of Brain Connectomes Empowered by Brain-Environment Interaction in Multitask Learning Landscape**  
   [paper](https://arxiv.org/abs/2510.18910) · *Ziquan Wei et al.* · arXiv 2025  
@@ -1131,6 +1155,10 @@ Models pretrained across two or more brain-recording modalities. [Browse all Mul
 - **A generalisable foundation model of human electrophysiology with a shared cortical representation `EEG` `MEG` `iEEG`**  
   [paper](https://arxiv.org/abs/2612.34320) · *Qinfan Xiao et al.* · arXiv 2026  
   BrainOmni2 is a self-supervised foundation model that learns a shared, cortically organized latent space across EEG, MEG, and iEEG without requiring biophysical source models.
+
+- **A foundation model of visual brain activity across modalities and species `EEG` `MEG` `Spikes` `fMRI`**  
+  [paper](https://arxiv.org/abs/2612.24909) · *Dongyang Li et al.* · arXiv 2026 · [code](https://neuroplato.github.io)  
+  NeuroPlato is a unified foundation model that learns a shared representation space for any-to-any mapping between visual stimuli and neural recordings across seven modalities and three species.
 
 - **Self-Supervised Learning with Recursive Quadrature Filters for Neural Time Series `EEG` `iEEG`**  
   [paper](https://arxiv.org/abs/2611.26856) · *Mirko Morello et al.* · arXiv 2026  
