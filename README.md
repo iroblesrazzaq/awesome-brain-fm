@@ -2,17 +2,17 @@
 
 Foundation models pretrained on recordings of brain activity: EEG, MEG, iEEG/ECoG, spiking and calcium imaging, fMRI, and fNIRS. Generated from the [Brain FM Digest](https://iroblesrazzaq.github.io/brain-fm-digest/), which tracks every brain-FM paper on arXiv (benchmarks, surveys and post-training work too). This list keeps only papers that introduce a new model.
 
-**283 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
+**288 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
 
 ## Contents
 
-- [EEG](#eeg) (148)
+- [EEG](#eeg) (149)
 - [MEG](#meg) (6)
-- [iEEG / ECoG / sEEG](#ieeg--ecog--seeg) (13)
-- [Spiking & Calcium Imaging](#spiking--calcium-imaging) (32)
+- [iEEG / ECoG / sEEG](#ieeg--ecog--seeg) (15)
+- [Spiking & Calcium Imaging](#spiking--calcium-imaging) (33)
 - [fMRI](#fmri) (59)
 - [fNIRS](#fnirs) (2)
-- [Multimodal (2+ brain modalities)](#multimodal-2-brain-modalities) (23)
+- [Multimodal (2+ brain modalities)](#multimodal-2-brain-modalities) (24)
 
 ## EEG
 
@@ -27,6 +27,10 @@ The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https:/
 - **Beyond Scaling: How Architecture, Training Dynamics, and Readout Shape EEG Foundation Models**  
   [paper](https://arxiv.org/abs/2612.42653) · *Jeet Bandhu Lahiri et al.* · arXiv 2026  
   A systematic study of EEG foundation model design choices that results in Chiku, a family of compact encoders outperforming larger models on clinical tasks.
+
+- **An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center**  
+  [paper](https://arxiv.org/abs/2612.38557) · *Maximilian Kalcher et al.* · arXiv 2026 · [code](unknown)  
+  A generic hierarchical transformer pretrained on 250,000 hours of single-site clinical EEG using a joint-embedding predictive architecture.
 
 - **BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering**  
   [paper](https://arxiv.org/abs/2612.37439) · *Antoine Honoré et al.* · arXiv 2026  
@@ -684,9 +688,17 @@ The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https:/
   [paper](https://arxiv.org/abs/2512.19097) · *Danny Dongyeop Han et al.* · arXiv 2025 · [code](https://anonymous.4open.science/r/DIVER-1)  
   DIVER-1 is a family of EEG/iEEG foundation models trained on 59.3k hours of diverse electrophysiological data, achieving state-of-the-art performance across established benchmarks.
 
+- **A Composable Channel-Adaptive Architecture for Seizure Classification**  
+  [paper](https://arxiv.org/abs/2512.19123) · *Francesco Carzaniga et al.* · arXiv 2025  
+  A channel-adaptive architecture for iEEG seizure classification using vector-symbolic fusion and long-term memory to handle heterogeneous recording setups.
+
 - **From Minutes to Days: Scaling Intracranial Speech Decoding with Supervised Pretraining**  
   [paper](https://arxiv.org/abs/2512.15830) · *Linnea Evanson et al.* · arXiv 2025  
   A framework for scaling iEEG speech decoding by using supervised contrastive pretraining on week-long clinical recordings.
+
+- **BaRISTA: Brain Scale Informed Spatiotemporal Representation of Human Intracranial Neural Activity**  
+  [paper](https://arxiv.org/abs/2512.12135) · *Lucine L. Oganesian et al.* · arXiv 2025  
+  A spatiotemporal transformer for iEEG that optimizes downstream decoding by flexibly encoding and masking neural activity at various spatial scales, from single channels to brain lobes.
 
 - **Functional embeddings enable Aggregation of multi-area SEEG recordings over subjects and sessions**  
   [paper](https://arxiv.org/abs/2510.27090) · *Sina Javadzadeh et al.* · arXiv 2025 · [code](https://github.com/ICLR-Functional-Embedding/ICLR2026_Functional_Map)  
@@ -731,6 +743,10 @@ The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https:/
 [Browse all Spiking & Calcium Imaging papers in the digest](https://iroblesrazzaq.github.io/brain-fm-digest/spikes/).
 
 ### 2026
+
+- **In-context calibration enables universal motor decoding across individuals, tasks and species**  
+  [paper](https://arxiv.org/abs/2612.49156) · *Mu Nan et al.* · arXiv 2026 · [code](https://ezacngm.github.io/PANEA/)  
+  PANEA is a fine-tuning-free motor decoder that uses in-context calibration to generalize across individuals, tasks, and species.
 
 - **Adapting Pretrained ASR Models for Brain-to-Text Decoding**  
   [paper](https://arxiv.org/abs/2612.37829) · *Joseph T. Costello et al.* · arXiv 2026  
@@ -1147,6 +1163,10 @@ The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https:/
 Models pretrained across two or more brain-recording modalities. [Browse all Multimodal (2+ brain modalities) papers in the digest](https://iroblesrazzaq.github.io/brain-fm-digest/).
 
 ### 2026
+
+- **Universal Brain Model: scaling a single architecture across recording devices `EEG` `MEG` `iEEG` `fMRI`**  
+  [paper](https://arxiv.org/abs/2612.34411) · *Hubert Banville et al.* · arXiv 2026 · [code](https://github.com/brain-fm/universal-brain-model)  
+  A unified foundation model trained across five major brain recording modalities (EEG, MEG, iEEG, fMRI, fNIRS) using a shared transformer architecture.
 
 - **UniBraD: A Unified Multimodal Multitask Framework for Non-invasive Brain Decoding `EEG` `MEG` `fMRI`**  
   [paper](https://arxiv.org/abs/2612.34929) · *Yulin Zhou et al.* · arXiv 2026 · [code](https://github.com/Yulia-lin/UniBraD)  
