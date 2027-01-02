@@ -2,17 +2,17 @@
 
 Foundation models pretrained on recordings of brain activity: EEG, MEG, iEEG/ECoG, spiking and calcium imaging, fMRI, and fNIRS. Generated from the [Brain FM Digest](https://iroblesrazzaq.github.io/brain-fm-digest/), which tracks every brain-FM paper on arXiv (benchmarks, surveys and post-training work too). This list keeps only papers that introduce a new model.
 
-**288 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
+**290 models.** Newest first within each year. Updated automatically from the digest; to add or remove a paper, open an issue.
 
 ## Contents
 
 - [EEG](#eeg) (149)
 - [MEG](#meg) (6)
 - [iEEG / ECoG / sEEG](#ieeg--ecog--seeg) (15)
-- [Spiking & Calcium Imaging](#spiking--calcium-imaging) (33)
+- [Spiking & Calcium Imaging](#spiking--calcium-imaging) (34)
 - [fMRI](#fmri) (59)
 - [fNIRS](#fnirs) (2)
-- [Multimodal (2+ brain modalities)](#multimodal-2-brain-modalities) (24)
+- [Multimodal (2+ brain modalities)](#multimodal-2-brain-modalities) (25)
 
 ## EEG
 
@@ -776,6 +776,10 @@ The EEG list is also kept, hand-curated with venues, at [awesome-eeg-fm](https:/
   [paper](https://arxiv.org/abs/2608.04389) · *Luyao Jin et al.* · arXiv 2026  
   A framework that scales neural decoding by aligning neural activity with representations pretrained on large-scale behavioral and robotic trajectories.
 
+- **CAPT: A Multi-task Continuous Autoregressive Transformer enabling Cross-dataset and Cross-species Transfer for Calcium Population Dynamics**  
+  [paper](https://arxiv.org/abs/2607.23258) · *Xinhong Xu et al.* · arXiv 2026  
+  A continuous autoregressive transformer for calcium imaging that enables cross-dataset and cross-species transfer of neural population representations.
+
 - **Cross-Subject Modeling for Widefield Calcium Imaging via Atlas-Aligned Spatiotemporal Tokenization**  
   [paper](https://arxiv.org/abs/2607.09754) · *Mohammad Hosseini et al.* · arXiv 2026 · [code](https://github.com/ShanechiLab/WiCAT/)  
   A multi-subject foundation model for widefield calcium imaging that uses atlas-aligned tokenization to enable zero-shot behavior decoding across subjects.
@@ -1215,6 +1219,10 @@ Models pretrained across two or more brain-recording modalities. [Browse all Mul
 - **MindAlign: Bridging EEG, Vision, and Language for Zero-Shot Visual Decoding `EEG` `MEG`**  
   [paper](https://arxiv.org/abs/2605.24523) · *Zexuan Chen et al.* · arXiv 2026 · [code](https://github.com/anon-eeg/eeg_image_decoding)  
   A tri-modal contrastive framework that aligns EEG, images, and LLM-generated text for zero-shot visual decoding.
+
+- **STEP: Scientific Time-Series Encoder Pretraining via Cross-Domain Distillation `EEG` `MEG` `iEEG` `Spikes`**  
+  [paper](https://arxiv.org/abs/2603.18688) · *Chen Zhang et al.* · arXiv 2026  
+  A cross-domain distillation framework that leverages foundation models from audio, general time series, and brain signals to create a unified encoder for scientific time series.
 
 - **Brain-OF: An Omnifunctional Foundation Model for fMRI, EEG and MEG `EEG` `MEG` `fMRI`**  
   [paper](https://arxiv.org/abs/2602.23410) · *Hanning Guo et al.* · arXiv 2026  
